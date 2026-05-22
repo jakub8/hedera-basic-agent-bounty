@@ -1,6 +1,4 @@
-# Hedera AI Bounty Submission Draft
-
-Submission has not been sent. This file is a draft for user review.
+# Hedera AI Bounty Submission Values
 
 ## Form Fields
 
