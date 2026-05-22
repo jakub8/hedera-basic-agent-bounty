@@ -1,0 +1,23 @@
+{
+  "name": "hedera-basic-agent-bounty",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Safe Week 1 Hedera AI Bounty demo using Hedera Agent Kit.",
+  "scripts": {
+    "demo": "node src/cli.js --prompt \"What's my HBAR balance?\"",
+    "test": "node --test",
+    "check": "for file in src/*.js test/*.js; do node --check \"$file\"; done"
+  },
+  "dependencies": {
+    "@hashgraph/hedera-agent-kit": "^4.0.0",
+    "@hashgraph/hedera-agent-kit-langchain": "^1.0.0",
+    "@hiero-ledger/sdk": "^2.84.0",
+    "@langchain/openai": "^1.1.1",
+    "dotenv": "^17.2.3",
+    "langchain": "^1.4.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
