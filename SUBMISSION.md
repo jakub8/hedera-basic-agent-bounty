@@ -7,10 +7,10 @@ Submission has not been sent. This file is a draft for user review.
 - Project name: Fun Basic Hedera Agent
 - Bounty: Week 1: Fun Basic Hedera Agent
 - Project description: A safe starter Hedera assistant that uses Hedera Agent Kit and defaults to dry-run or return-bytes behavior for fund-moving actions.
-- GitHub repository URL: TODO after publishing this local folder
-- Demo or social-media URL: TODO after recording demo
+- GitHub repository URL: https://github.com/jakub8/hedera-basic-agent-bounty
+- Demo or social-media URL: https://github.com/jakub8/hedera-basic-agent-bounty/blob/master/DEMO.md
 - Wallet address: 0.0.10488907
-- Feedback link: TODO after posting `FEEDBACK_DRAFT.md`
+- Feedback link: https://github.com/hashgraph/hedera-agent-kit-js/issues/841
 
 ## Project Summary
 
